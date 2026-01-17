@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Google Add Font Inter */
+.work-sans {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* shared styles */
+.display-flex {
+    display: flex;
+}
+
+.continer {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.text-hadding {
+    color: rgba(255, 255, 255, 1);
+
+}
+
+.text-gray {
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 28px;
+}
+
+.bg-color{
+    background: linear-gradient(180.00deg, rgb(34, 32, 32) 0%,rgba(119.41, 119.41, 119.41, 0) 100%);
+}
+
+.bg{
+    background-color: rgb(15, 15, 15);
+}
+
+
+
+
+
+
+/* navbar related styles */
+
+.navbar {
+    justify-content: space-between;
+    margin-top: 10px;
+    align-items: center;
+    margin-top: 20px;
+}
+.brand{
+    font-size: 36px;
+    color: red;
+    font-style: italic;
+    font-weight: 800;
+}
+
+.li-link {
+    text-decoration: none;
+    margin-right: 47px;
+    font-size: 18px;
+font-weight: 400; 
+}
+
+.ul-link{
+    border-radius: 57px;
+    border: 1px solid rgb(58, 58, 58);
+    padding: 10px 15px 10px 15px;
+}
+
+.home{
+    border-radius: 46px;
+background: rgba(230, 83, 60, 1);
+padding: 8px 20px 8px 20px;
+}
